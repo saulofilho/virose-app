@@ -1,0 +1,6 @@
+{
+  "name": "Virose - Diagnóstico Infalível",
+  "description": "Simulador de diagnóstico médico bem-humorado, gerador de atestado e receita médica, mini-game de imunidade e guia de hidratação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
